@@ -1,0 +1,4 @@
+# Jellyfin
+jellyfin-config/
+jellyfin-cache/
+*.log
